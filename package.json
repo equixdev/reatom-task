@@ -1,0 +1,20 @@
+{
+  "name": "reatom-analog",
+  "version": "1.0.0",
+  "description": "A simple Reatom-inspired state management library",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/example.js"
+  },
+  "keywords": ["state-management", "typescript"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/node": "^20.0.0"
+  }
+}
+
